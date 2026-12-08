@@ -1,4 +1,3 @@
-import Span from "@/components/Span/Span";
 import Image from "next/image";
 
 export default function Hero() {
@@ -32,23 +31,33 @@ export default function Hero() {
       </div>
       <div
         className="
-        flex flex-wrap
-        text-center p-2 my-2 
+        flex flex-col items-center
+        p-4 my-2 
         mx-auto
         bg-myWhite-light 
         w-[92%] h-fit max-w-[55rem]
         text-myBlack-dark 
         rounded-sm"
       >
-        <div className="w-[95%] m-auto lg:text-[1.5rem]">
-          <p>I specialize in</p>
-          <Span text="React" />
-          <Span text="TypeScript" /> 
-          <Span text="Tailwind" />
-          <Span text="Node.js" />
-          <Span text="AWS" />
-          <Span text="Vitest" />
-        </div>
+        <p className="w-full text-center">
+          I build and own production software at Red Ventures:
+        </p>
+        <ul className="w-fit mb-2">
+          <li>• Telecom API integrations</li>
+          <li>• Federated GraphQL services</li>
+          <li>• And the cloud infrastructure behind them.</li>
+        </ul>
+        <p className="w-full text-center">The checkouts I work on handle{" "}
+        <span className="text-myBlack-dark font-bold text-xl">
+          millions of dollars in sales a year
+        </span>{" "}
+        for thousands of agents worldwide.
+        </p>
+        <p className="w-full text-center">
+          I've moved systems from Java and ActiveMQ to Node, React, X-State, and GraphQL,
+          and I own them after they ship, with AWS and New Relic for
+          observability.
+        </p>
       </div>
     </div>
   );

@@ -47,7 +47,7 @@ const nvelope = {
   link: "https://www.nvelopes.app",
   href: "coding//projects#nvelope",
   id: "nvelope",
-  label: "Nvelope",
+  label: "Nvelopes",
   description:
     "A personal finance management app built with React, TypeScript, Firebase, and Tailwind. Old school budgeting with digital envelopes.",
   image: "/images/nvelopesIcon.png",

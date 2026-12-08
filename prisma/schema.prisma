@@ -6,7 +6,7 @@ generator client {
 
 datasource db {
   provider = "postgres"
-  schemas  = ["music", "public"]
+  schemas  = ["music", "public", "coding"]
 }
 
 model Account {
@@ -60,22 +60,23 @@ model VerificationToken {
 }
 
 model artists {
-  id    Int     @id @default(autoincrement())
-  name  String  @db.VarChar(255)
-  songs songs[]
+  id     Int      @id @default(autoincrement())
+  name   String   @db.VarChar(255)
+  songs  songs[]
   videos videos[]
+
   @@schema("music")
 }
 
 model songs {
-  id        Int     @id @default(autoincrement())
-  artist_id Int
-  title     String  @db.VarChar(255)
-  src       String? @db.VarChar(1500)
-  img       String? @db.VarChar(1500)
-  is_cover  Boolean
+  id         Int     @id @default(autoincrement())
+  artist_id  Int
+  title      String  @db.VarChar(255)
+  src        String? @db.VarChar(1500)
+  img        String? @db.VarChar(1500)
+  is_cover   Boolean
   songwriter String? @db.VarChar(255)
-  artists   artists @relation(fields: [artist_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  artists    artists @relation(fields: [artist_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
 
   @@schema("music")
 }
@@ -91,3 +92,23 @@ model videos {
 
   @@schema("music")
 }
+
+model ProjectLink {
+  id         String    @id @default(cuid())
+  href       String    @db.Text()
+  label      String    @db.Text()
+  projects   projects? @relation(fields: [projectsId], references: [id])
+  projectsId String?
+
+  @@schema("coding")
+}
+
+model projects {
+  id          String        @id @default(cuid())
+  title       String        @db.VarChar(255)
+  description String        @db.Text()
+  links       ProjectLink[]
+  photos      String[]      @db.Text()
+
+  @@schema("coding")
+} 
