@@ -3,7 +3,7 @@ export const ROUTES = {
     { name: "Home", path: "/" },
     { name: "Contact", path: "/contact" },
     { name: "Coding", path: "/coding" },
-    { name: "Resume", path: "/resumeJune2025.pdf", isExternal: true },
+    { name: "Resume", path: "/resume.pdf", isExternal: true },
   ],
   music: [
     { name: "Home", path: "/" },
