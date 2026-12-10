@@ -99,6 +99,7 @@ export default function Contact() {
             <h2 className="text-3xl text-center w-full text-myWhite-light">
               Contact Lee
             </h2>
+            <a className="text-myBlue-light" href="mailto:lee.dyer.dev@gmail.com">lee.dyer.dev@gmail.com</a>
             <InputField
               labelName="Name*"
               id="name"

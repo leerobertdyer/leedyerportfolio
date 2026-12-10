@@ -1,7 +1,6 @@
 export const ROUTES = {
   coding: [
     { name: "Home", path: "/" },
-    { name: "Projects", path: "/coding/projects" },
     { name: "Contact", path: "/contact" },
     { name: "Coding", path: "/coding" },
     { name: "Resume", path: "/resumeJune2025.pdf", isExternal: true },
