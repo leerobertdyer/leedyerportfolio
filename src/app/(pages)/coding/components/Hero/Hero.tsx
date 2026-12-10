@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col bg-myBlack-base">
       <div className="h-fit flex justify-evenly items-center py-4">
         <div className="w-[8rem] h-[8rem] overflow-hidden rounded-xl ml-2">
           <Image
@@ -42,7 +42,7 @@ export default function Hero() {
         <p className="w-full text-center">
           I work on live, high-impact sales platforms used by agents worldwide.
         </p>
-        <p>Next.js and federated GraphQL across 17 services, with</p>
+        <p>Next.js and federated GraphQL across 15 services, with</p>
         <p className="w-full text-center text-myBlack-dark font-bold text-xl">
           New Relic alarms on every funnel step
         </p>

@@ -6,12 +6,11 @@ type PropsDefinition = {
   children: React.ReactNode;
 };
 
-
 export const metadata: Metadata = {
   openGraph: {
-    title: "Lee Dyer ~ Full Stack Developer",
+    title: "Lee Dyer ~ Full Stack Software Engineer",
     description:
-    "Lee Dyer is a full stack developer specializing in React, Next.js, TypeScript, Node.js, and postgres. View his projects or get in touch",
+      "Lee Dyer is a full stack software engineer specializing in React, Next.js, TypeScript, GraphQL, and postgres. View his projects or get in touch",
     url: "https://www.leedyer.com/coding",
     images: [
       {
@@ -24,12 +23,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lee Dyer - Music",
-    description: "Lee Dyer - Alt/Acoustic/Folk/Indie",
-    images: [
-      "https://www.leedyer.com/images/profilePicSmaller.jpg",
-      "https://www.leedyer.com/images/leeBlueKneeling.jpg",
-    ],
+    title: "Lee Dyer ~ Full Stack Software Engineer",
+    description:
+      "Lee Dyer is a full stack software engineer specializing in React, Next.js, TypeScript, GraphQL, and postgres. View his projects or get in touch",
+    images: ["https://www.leedyer.com/images/profilePicSmaller.jpg"],
   },
 };
 
@@ -37,7 +34,11 @@ export default function Layout({ children }: PropsDefinition) {
   return (
     <>
       <Nav links={ROUTES.coding} />
-      {children}
+      <div
+        className="w-screen h-screen"
+      >
+        {children}
+      </div>
     </>
   );
 }
