@@ -24,7 +24,7 @@ export default function Hero() {
           <p className="text-md ">
             With a focus in
             <span className="block text-center text-sm sm:text-xl text-myPink-lighter animate-fade-in-slowest">
-              React | TypeScript | Node.js
+              React | Next.js | TypeScript | GraphQL
             </span>
           </p>
         </div>
@@ -40,23 +40,14 @@ export default function Hero() {
         rounded-sm"
       >
         <p className="w-full text-center">
-          I build and own production software at Red Ventures:
+          I work on live, high-impact sales platforms used by agents worldwide.
         </p>
-        <ul className="w-fit mb-2">
-          <li>• Telecom API integrations</li>
-          <li>• Federated GraphQL services</li>
-          <li>• And the cloud infrastructure behind them.</li>
-        </ul>
-        <p className="w-full text-center">The checkouts I work on handle{" "}
-        <span className="text-myBlack-dark font-bold text-xl">
-          millions of dollars in sales a year
-        </span>{" "}
-        for thousands of agents worldwide.
+        <p>Next.js and federated GraphQL across 17 services, with</p>
+        <p className="w-full text-center text-myBlack-dark font-bold text-xl">
+          New Relic alarms on every funnel step
         </p>
         <p className="w-full text-center">
-          I've moved systems from Java and ActiveMQ to Node, React, X-State, and GraphQL,
-          and I own them after they ship, with AWS and New Relic for
-          observability.
+          that catch problems before customers do.
         </p>
       </div>
     </div>
