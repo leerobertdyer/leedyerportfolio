@@ -43,14 +43,48 @@ export default function OnMyOwn() {
         </h2>
       </div>
 
-      <div className="mt-4 w-[90vw] max-w-[50rem] h-fit p-4 bg-myBlack-dark text-white rounded-md m-auto flex flex-col gap-4 text-sm">
-        <h3 className="text-xl text-myPink-dark">Erin Dawn Campbell</h3>
-        <p>
-          A full e-commerce site for a clothing designer, with Stripe checkout,
-          an inventory admin backend, React, Vite, and Firebase.
-        </p>
+      <div className="w-[90vw] max-w-[50rem] h-fit p-4 bg-myBlack-dark text-white rounded-md m-auto flex flex-col gap-4 text-sm mt-4">
+        <div>
+          <a
+            href="https://apps.apple.com/us/app/nvelopes-envelope-budgeting/id6794966079"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <h4 className="text-xl text-myBlue-light mb-2">Nvelopes</h4>
+          </a>
+          <div className="flex gap-4 justify-center w-full text-myBlue-light">
+            <a
+              href="https://www.nvelopes.app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Website
+            </a>
+            <a
+              href="https://apps.apple.com/us/app/nvelopes-envelope-budgeting/id6794966079"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              App Link
+            </a>
+            <a
+              href="https://github.com/leerobertdyer/nvelopes-mobile"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Github Repo
+            </a>
+          </div>
+          <p>
+            An envelope budgeting app for web and iOS, built solo in React
+            Native (Expo) and Firebase. Features include multi-budget sharing,
+            Google/Apple sign-in, Firestore security rules, a debt snowball
+            engine, and 100+ unit tests. Live on the web and in iOS TestFlight.
+            Swap in the App Store link when it ships.
+          </p>
+        </div>
         <div className="flex flex-col md:flex-row items-center justify-center gap-4">
-          {edcShots.map((s) => (
+          {nvelopesShots.map((s) => (
             <div
               key={s.src}
               className="relative h-[360px] w-[200px] overflow-hidden rounded-lg"
@@ -67,19 +101,36 @@ export default function OnMyOwn() {
         </div>
       </div>
 
-      <div className="w-[90vw] max-w-[50rem] h-fit p-4 bg-myBlack-dark text-white rounded-md m-auto flex flex-col gap-4 text-sm mt-4">
-        <div>
-          <h4 className="text-xl text-myBlue-light mb-2">Nvelopes</h4>
-          <p>
-            An envelope budgeting app for web and iOS, built solo in React
-            Native (Expo) and Firebase. Features include multi-budget sharing,
-            Google/Apple sign-in, Firestore security rules, a debt snowball
-            engine, and 100+ unit tests. Live on the web and in iOS TestFlight.
-            Swap in the App Store link when it ships.
-          </p>
+      <div className="mt-4 w-[90vw] max-w-[50rem] h-fit p-4 bg-myBlack-dark text-white rounded-md m-auto flex flex-col gap-4 text-sm">
+        <a
+          href="https://www.erindawncampbell.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <h3 className="text-xl text-myPink-dark">Erin Dawn Campbell</h3>
+        </a>
+        <div className="flex gap-4 justify-center w-full text-myBlue-light">
+          <a
+            href="https://www.erindawncampbell.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Website
+          </a>
+          <a
+            href="https://github.com/leerobertdyer/erin_dawn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Github Repo
+          </a>
         </div>
+        <p>
+          A full e-commerce site for a clothing designer, with Stripe checkout,
+          an inventory admin backend, React, Vite, and Firebase.
+        </p>
         <div className="flex flex-col md:flex-row items-center justify-center gap-4">
-          {nvelopesShots.map((s) => (
+          {edcShots.map((s) => (
             <div
               key={s.src}
               className="relative h-[360px] w-[200px] overflow-hidden rounded-lg"
