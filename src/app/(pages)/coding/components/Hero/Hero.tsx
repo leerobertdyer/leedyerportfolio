@@ -42,12 +42,13 @@ export default function Hero() {
         <p className="w-full text-center">
           I work on live, high-impact sales platforms used by agents worldwide.
         </p>
-        <p>Next.js and federated GraphQL across 15 services, with</p>
+        <p>Next.js and federated GraphQL</p> 
+        <p>Across 17+ services</p>
         <p className="w-full text-center text-myBlack-dark font-bold text-xl">
           New Relic alarms on every funnel step
         </p>
         <p className="w-full text-center">
-          that catch problems before customers do.
+          Catching problems before they are reported.
         </p>
       </div>
     </div>

@@ -29,13 +29,13 @@ export default function AtWork() {
           <p>
             • I've taken ownership of our observability - building a reusable
             Terraform and New Relic funnel-alert module which provides coverage
-            across 15+ production subgraphs, so problems surface before
+            across 17+ production subgraphs, so problems surface before
             customers see them.
           </p>
           <p>
-            • Added cross-service distributed tracing (W3C traceparent via
-            AsyncLocalStorage) across the sales, PCI, and GraphQL services, plus
-            an Admin Alert Triage tool built on NRQL logs.
+            • Implemented a shared journeyId that correlates logs across every
+            hop of the agent journey (sales, PCI, and GraphQL services), plus an
+            Admin Alert Triage tool built on NRQL logs.
           </p>
 
           <p>
